@@ -2,7 +2,9 @@
 
 > Printable Swedish flash card decks and games, hosted by Moppe, a round ginger kitten in a blue scarf with a yellow stripe.
 
-*An experimental pet project. The card files and the drawing code are private; this repository describes the idea.*
+**Status:** Experimental. A personal project that may never be released.
+
+*The card files and the drawing code are private; this repository describes the idea.*
 
 ![Verbkvartetten box and sample cards](assets/svenska-kort-sample.png)
 *A few sample cards and the Verbkvartetten box, at preview resolution.*
